@@ -1,0 +1,9 @@
+file	path	n_rows	description
+all.common_prs_scores.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/all.common_prs_scores.tsv	1033	Common PRS scores for all replication samples.
+all.rare_variant_prs_scores.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/all.rare_variant_prs_scores.tsv	1033	Rare pathway and summed rare PRS scores for all replication samples.
+all.prs_scores.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/all.prs_scores.tsv	1033	Common, rare, and combined PRS scores for all replication samples.
+long_only.common_prs_scores.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/long_only.common_prs_scores.tsv	590	Common PRS scores for controls and Long samples only.
+long_only.rare_variant_prs_scores.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/long_only.rare_variant_prs_scores.tsv	590	Rare pathway and summed rare PRS scores for controls and Long samples only.
+long_only.prs_scores.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/long_only.prs_scores.tsv	590	Common, rare, and combined PRS scores for controls and Long samples only.
+prs_score_parameters.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/prs_score_parameters.tsv	371	Common-variant and rare-pathway score parameters used to compute PRS values.
+prs_score_summary.tsv	/Users/wangyanbing/Documents/HKU/prs_common_rare/newPRSresults.2025Aug/prs_score_generation/results/prs_score_summary.tsv	65	Per-phenotype summary statistics for generated PRS columns.
