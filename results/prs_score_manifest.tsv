@@ -1,0 +1,9 @@
+file	path	n_rows	description
+all.common_prs_scores.tsv	results/all.common_prs_scores.tsv	1033	Common PRS scores (11-SNP S8 weights) for all discovery cohort samples.
+all.rare_variant_prs_scores.tsv	results/all.rare_variant_prs_scores.tsv	1033	Rare pathway and summed rare PRS scores for all discovery cohort samples.
+all.prs_scores.tsv	results/all.prs_scores.tsv	1033	Common, rare, and combined PRS scores for all discovery cohort samples.
+long_only.common_prs_scores.tsv	results/long_only.common_prs_scores.tsv	590	Common PRS scores (11-SNP S8 weights) for controls and L-HSCR/TCA samples only.
+long_only.rare_variant_prs_scores.tsv	results/long_only.rare_variant_prs_scores.tsv	590	Rare pathway and summed rare PRS scores for controls and L-HSCR/TCA samples only.
+long_only.prs_scores.tsv	results/long_only.prs_scores.tsv	590	Common, rare, and combined PRS scores for controls and L-HSCR/TCA samples only.
+prs_score_parameters.tsv	results/prs_score_parameters.tsv	371	Common-variant S8 weights and rare-pathway parameters used to compute PRS values.
+prs_score_summary.tsv	results/prs_score_summary.tsv	65	Per-phenotype summary statistics for generated PRS columns.
